@@ -1,63 +1,63 @@
-<！doctype 超文本标记语言>
-<超文本标记语言 朗="zh-CN">
-<头>
-    <meta 字符集="UTF-8">
-    <meta 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0">
-    <标题>芙芙云 - 官网门户</标题>
-    <风格>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>芙芙云 - 官网门户</title>
+    <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        身体 {
+        body {
             font-family: "Microsoft YaHei", sans-serif;
-            背景: linear-gradient(45deg, #ffe6f2, #fff0f7, #ffffff);
+            background: linear-gradient(45deg, #ffe6f2, #fff0f7, #ffffff);
             background-size: 200% 200%;
-            动画: gradientMove 15s ease 无限的;
-            显示: 弯曲;
+            animation: gradientMove 15s ease infinite;
+            display: flex;
             flex-direction: column;
-            justify-content: 中心;
-            其他: 中心;
+            justify-content: center;
+            align-items: center;
             min-height: 100vh;
-            颜色: #333;
-            padding: 20PX;
+            color: #333;
+            padding: 20px;
             overflow: hidden;
-            位置: relative;
+            position: relative;
         }
         /* LOGO 样式：响应式高度 + 白色背景 */
         .logo {
-            位置: 已修复;
-            top: 20PX;
-            左: 20PX;
-            高度: 33PX; /* 电脑端高度 */
-            宽度: auto; /* 宽度自适应，保持比例 */
-            背景色: #ffffff; /* 白色背景 */
-            padding: 2PX; /* 可选：增加内边距，让背景不贴LOGO边缘 */
-            边界半径: 2PX; /* 可选：轻微圆角，更美观 */
-            Z指数: 20;
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            height: 33px; /* 电脑端高度 */
+            width: auto; /* 宽度自适应，保持比例 */
+            background-color: #ffffff; /* 白色背景 */
+            padding: 2px; /* 可选：增加内边距，让背景不贴LOGO边缘 */
+            border-radius: 2px; /* 可选：轻微圆角，更美观 */
+            z-index: 20;
         }
         /* 媒体查询：手机端高度改为28px */
-        @media (max-width: 768PX) {
+        @media (max-width: 768px) {
             .logo {
-                高度: 28PX;
+                height: 28px;
             }
         }
         @keyframes gradientMove {
-            0% { 背景位置: 0% 50%; }
-            50% { 背景位置: 100% 50%; }
-            100% { 背景位置: 0% 50%; }
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
         }
-        .雪花 {
-            位置: 绝对的;
-            背景: 其他(255, 255, 255, 0.8);
-            边界半径: 50%;
-            筛选: 模糊(1PX);
-            动画: 降雪 线性的 无限的;
+        .snowflake {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            filter: blur(1px);
+            animation: snowfall linear infinite;
         }
-        @keyframes 降雪 {
+        @keyframes snowfall {
             0% {
-                改变: translateY(-10PX) rotate(0deg);
+                transform: translateY(-10px) rotate(0deg);
                 opacity: 0;
             }
             10% {
@@ -67,99 +67,99 @@
                 opacity: 1;
             }
             100% {
-                改变: translateY(100vh) rotate(360deg);
+                transform: translateY(100vh) rotate(360deg);
                 opacity: 0;
             }
         }
         .container {
             text-align: center;
-            max-width: 600PX;
-            背景色: rgba(255, 255, 255, 0.9);
+            max-width: 600px;
+            background-color: rgba(255, 255, 255, 0.9);
             padding: 50px 30px;
             border-radius: 10px;
-箱阴影：02px15pxrgba(255，153，204，0.2)；
-Z指数：10；
+            box-shadow: 0 2px 15px rgba(255, 153, 204, 0.2);
+            z-index: 10;
         }
-.提示 {
-字体大小：18px；
-线高：1.8；
-底边距：30px；
+        .tips {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 30px;
         }
-        .官方链接 {
-显示：内联块；
+        .official-link {
+            display: inline-block;
             font-size: 20px;
-            颜色: #fff;
-背景颜色：#ff80b0；
-            文字装饰: 无;
-填料：12px30px；
+            color: #fff;
+            background-color: #ff80b0;
+            text-decoration: none;
+            padding: 12px 30px;
             border-radius: 5px;
-穿越：背景颜色0.3s；
+            transition: background-color 0.3s;
         }
-        .官方链接:盘旋 {
-            背景色超文本标记语言
+        .official-link:hover {
+            background-color: #ff66a3;
         }
-        .页脚 {
-            位置: 已修复;
-底部：20px；
-字体大小: 14px
-背景颜色：rgba(255，255，255，0.9)；
-Z指数：10；
-显示：柔性；
-对齐项：居中；
+        .footer {
+            position: fixed;
+            bottom: 20px;
+            font-size: 14px;
+            color: #666;
+            z-index: 10;
+            display: flex;
+            align-items: center;
         }
-        .页脚 一个 {
-            颜色: #666;
-            文字装饰: 无;
-显示：柔性；
-对齐项：居中；
-间隙：6px；
+        .footer a {
+            color: #666;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
         }
-        .页脚 一个:盘旋 {
-文字装饰：划线；
+        .footer a:hover {
+            text-decoration: underline;
         }
         .miit-icon {
-            宽度: 16px;
-高度：16px；
-垂直对齐：中间；
-            对象拟合: contain;
+            width: 16px;
+            height: 16px;
+            vertical-align: middle;
+            object-fit: contain;
         }
-    </风格>
-</头>
-<身体>
-    ！--左上角logo-->
-    <IMG src="https://logo.fufuidc.com/logo1.png" alt="芙芙云标志" 班级="徽标">
+    </style>
+</head>
+<body>
+    <!-- 左上角LOGO -->
+    <img src="https://logo.fufuidc.com/logo1.png" alt="芙芙云LOGO" class="logo">
 
-    <其他 班级="容器">
-        <p 班级="提示">根据腾讯云要求，主域名fufuidc.com必须解析到他们服务器所以这个域名不做跳转</p>
-        <p 班级="提示">烦请用户点击下方链接前往云计算官网↓</p>
-        <一个 href="https://www.fufuidc.com" 目标="_空白" 班级="官方链接">https://www.fufuidc.com</一个>
-        <p 班级="提示" 风格="上边距: 30PX;">因此所造成的不便，敬请谅解！</p>
-    </其他>
-    <其他 班级="页脚">
-        <一个 href="https://beian.miit.gov.cn/" 目标="_空白">
-            <IMG src="https://dl.img.timecdn.cn/2025/03/12/1000013396.png" alt="工信部备案图标" 班级="miit图标">
+    <div class="container">
+        <p class="tips">根据腾讯云要求，主域名fufuidc.com必须解析到他们服务器所以这个域名不做跳转</p>
+        <p class="tips">烦请用户点击下方链接前往云计算官网↓</p>
+        <a href="https://www.fufuidc.com" target="_blank" class="official-link">https://www.fufuidc.com</a>
+        <p class="tips" style="margin-top: 30px;">因此所造成的不便，敬请谅解！</p>
+    </div>
+    <div class="footer">
+        <a href="https://beian.miit.gov.cn/" target="_blank">
+            <img src="https://dl.img.timecdn.cn/2025/03/12/1000013396.png" alt="工信部备案图标" class="miit-icon">
             蜀ICP备2024093216号
-        </一个>
-    </其他>
+        </a>
+    </div>
 
-    <脚本>
-        功能 createSnowflakes() {
-Const snowCount=50；
-Const身体=文档.query选择器('主体')；
-            为 (让 我 = 0; 我 < snowCount; 我++) {
-                Const 雪花 = 文档.createElement('div');
-雪花classList.添加('雪花')；
-                Const 尺寸 = 数学.随机() * 5 + 2;
-                雪花.风格.宽度 = `${尺寸}PX';
-                雪花.风格.高度 = `${尺寸}PX';
-                雪花.风格.左 = `${数学.随机() * 100}没有';
-                Const 时长 = 数学.随机() * 10 + 5;
-                雪花.风格.animationDuration = `${时长}s‘;
-                雪花.风格.animationDelay = `${数学.随机() * 5}s‘;
-身体.appendChild(雪花)；
+    <script>
+        function createSnowflakes() {
+            const snowCount = 50;
+            const body = document.querySelector('body');
+            for (let i = 0; i < snowCount; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.classList.add('snowflake');
+                const size = Math.random() * 5 + 2;
+                snowflake.style.width = `${size}px`;
+                snowflake.style.height = `${size}px`;
+                snowflake.style.left = `${Math.random() * 100}vw`;
+                const duration = Math.random() * 10 + 5;
+                snowflake.style.animationDuration = `${duration}s`;
+                snowflake.style.animationDelay = `${Math.random() * 5}s`;
+                body.appendChild(snowflake);
             }
         }
-窗户.onload=createSnowflakes；
-    </脚本>
-</身体>
-</身体>身体>
+        window.onload = createSnowflakes;
+    </script>
+</body>
+</html>
