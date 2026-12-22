@@ -1,0 +1,165 @@
+<！doctype 超文本标记语言>
+<超文本标记语言 朗="zh-CN">
+<头>
+    <meta 字符集="UTF-8">
+    <meta 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0">
+    <标题>芙芙云 - 官网门户</标题>
+    <风格>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        身体 {
+            font-family: "Microsoft YaHei", sans-serif;
+            背景: linear-gradient(45deg, #ffe6f2, #fff0f7, #ffffff);
+            background-size: 200% 200%;
+            动画: gradientMove 15s ease 无限的;
+            显示: 弯曲;
+            flex-direction: column;
+            justify-content: 中心;
+            其他: 中心;
+            min-height: 100vh;
+            颜色: #333;
+            padding: 20PX;
+            overflow: hidden;
+            位置: relative;
+        }
+        /* LOGO 样式：响应式高度 + 白色背景 */
+        .logo {
+            位置: 已修复;
+            top: 20PX;
+            左: 20PX;
+            高度: 33PX; /* 电脑端高度 */
+            宽度: auto; /* 宽度自适应，保持比例 */
+            背景色: #ffffff; /* 白色背景 */
+            padding: 2PX; /* 可选：增加内边距，让背景不贴LOGO边缘 */
+            边界半径: 2PX; /* 可选：轻微圆角，更美观 */
+            Z指数: 20;
+        }
+        /* 媒体查询：手机端高度改为28px */
+        @media (max-width: 768PX) {
+            .logo {
+                高度: 28PX;
+            }
+        }
+        @keyframes gradientMove {
+            0% { 背景位置: 0% 50%; }
+            50% { 背景位置: 100% 50%; }
+            100% { 背景位置: 0% 50%; }
+        }
+        .雪花 {
+            位置: 绝对的;
+            背景: 其他(255, 255, 255, 0.8);
+            边界半径: 50%;
+            筛选: 模糊(1PX);
+            动画: 降雪 线性的 无限的;
+        }
+        @keyframes 降雪 {
+            0% {
+                改变: translateY(-10PX) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                改变: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        .container {
+            text-align: center;
+            max-width: 600PX;
+            背景色: rgba(255, 255, 255, 0.9);
+            padding: 50px 30px;
+            border-radius: 10px;
+箱阴影：02px15pxrgba(255，153，204，0.2)；
+Z指数：10；
+        }
+.提示 {
+字体大小：18px；
+线高：1.8；
+底边距：30px；
+        }
+        .官方链接 {
+显示：内联块；
+            font-size: 20px;
+            颜色: #fff;
+背景颜色：#ff80b0；
+            文字装饰: 无;
+填料：12px30px；
+            border-radius: 5px;
+穿越：背景颜色0.3s；
+        }
+        .官方链接:盘旋 {
+            背景色超文本标记语言
+        }
+        .页脚 {
+            位置: 已修复;
+底部：20px；
+字体大小: 14px
+背景颜色：rgba(255，255，255，0.9)；
+Z指数：10；
+显示：柔性；
+对齐项：居中；
+        }
+        .页脚 一个 {
+            颜色: #666;
+            文字装饰: 无;
+显示：柔性；
+对齐项：居中；
+间隙：6px；
+        }
+        .页脚 一个:盘旋 {
+文字装饰：划线；
+        }
+        .miit-icon {
+            宽度: 16px;
+高度：16px；
+垂直对齐：中间；
+            对象拟合: contain;
+        }
+    </风格>
+</头>
+<身体>
+    ！--左上角logo-->
+    <IMG src="https://logo.fufuidc.com/logo1.png" alt="芙芙云标志" 班级="徽标">
+
+    <其他 班级="容器">
+        <p 班级="提示">根据腾讯云要求，主域名fufuidc.com必须解析到他们服务器所以这个域名不做跳转</p>
+        <p 班级="提示">烦请用户点击下方链接前往云计算官网↓</p>
+        <一个 href="https://www.fufuidc.com" 目标="_空白" 班级="官方链接">https://www.fufuidc.com</一个>
+        <p 班级="提示" 风格="上边距: 30PX;">因此所造成的不便，敬请谅解！</p>
+    </其他>
+    <其他 班级="页脚">
+        <一个 href="https://beian.miit.gov.cn/" 目标="_空白">
+            <IMG src="https://dl.img.timecdn.cn/2025/03/12/1000013396.png" alt="工信部备案图标" 班级="miit图标">
+            蜀ICP备2024093216号
+        </一个>
+    </其他>
+
+    <脚本>
+        功能 createSnowflakes() {
+Const snowCount=50；
+Const身体=文档.query选择器('主体')；
+            为 (让 我 = 0; 我 < snowCount; 我++) {
+                Const 雪花 = 文档.createElement('div');
+雪花classList.添加('雪花')；
+                Const 尺寸 = 数学.随机() * 5 + 2;
+                雪花.风格.宽度 = `${尺寸}PX';
+                雪花.风格.高度 = `${尺寸}PX';
+                雪花.风格.左 = `${数学.随机() * 100}没有';
+                Const 时长 = 数学.随机() * 10 + 5;
+                雪花.风格.animationDuration = `${时长}s‘;
+                雪花.风格.animationDelay = `${数学.随机() * 5}s‘;
+身体.appendChild(雪花)；
+            }
+        }
+窗户.onload=createSnowflakes；
+    </脚本>
+</身体>
+</身体>身体>
